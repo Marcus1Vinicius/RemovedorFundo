@@ -1,0 +1,4 @@
+rembg
+numpy==1.26.4
+pillow
+fastapi[standard]
